@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="PL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body{
+        background-color: lightslategray;
+        text-align: center;
+        font-size: x-large;
+        font-weight: bolder;
+
+      }
+      div{
+        display: flex;
+        flex-direction: column;
+        background-color: rgba(245, 245, 245, 0.37);
+        margin-top: 50px;
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+        border: 5px solid black;
+        border-radius: 30px 0px 30px 0px;
+        box-shadow: -15px 15px 100px rgba(0, 0, 0, 0.733);
+
+      }
+      form{
+        display: flex;
+        flex-direction: column;
+
+      }
+      input,select,textarea{
+        width: 140px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 10px;
+        margin-bottom: 10px;
+
+      }
+
+    </style>
+  </head>
+  <body>
+    <div>
+      <form>
+        <label for="check">Zaznacz</label>
+        <div style="flex-direction: row; margin-top: 4px; margin-bottom: 10px; width: 350px; background: 0; border: 0; box-shadow: 0 0 0; border-radius: 0;">
+        <label> 
+          <input type="checkbox" id="check" name="A" checked style="width: auto; margin-left: 40px; margin-right: 5px;">A
+        </label>
+        <label> 
+          <input type="checkbox" id="check" name="B" style="width: auto; margin-left: 40px; margin-right: 5px;">B
+        </label>
+        <label> 
+          <input type="checkbox" id="check" name="C" checked style="width: auto; margin-left: 40px; margin-right: 5px;">C
+        </label>
+        <label> 
+          <input type="checkbox" id="check" name="D" style="width: auto; margin-left: 40px; margin-right: 5px;">D
+        </label>
+        </div>
+        <label for="wybierz">wybierz opcje</label>
+        <select id="wybierz" name="wybierz" width="50px">
+          <option value="1">1</option>
+          <option value="2" disabled>2</option>
+          <option value="3">3</option>
+          <option value="4" disabled>4</option>
+        </select>
+        <label for="rozmiar">rozmiar</label>
+        <input type="range" id="rozmiar" name="rozmiar" min="0" max="100">
+        <label for="tekst">opinia</label>
+        <textarea id="tekst" name="opinia" rows="4" cols="7"></textarea>
+        <label for="kod">kod pocztowy</label>
+        <input type="text" id="kod" name="kod_pocztowy" pattern="\d{2}-\d{3}">
+        <label for="info">informacja</label>
+        <input type="text" id="info" name="info" readonly value="ważna informacja ">
+        <label for="req">zapoznałem się z BHP</label>
+        <label>
+          <input type="checkbox" id="req" name="musi" required style="width: auto; margin-right: 5px;">tak
+        </label>
+        <label for="wi">długi tekst</label>
+        <input type="text" id="wi"name="cos" size="80px" style="width:auto;">
+        <label for="krok">wybierz numer</label>
+        <input type="number" id="krok" name="numer" step="5">
+        <input type="submit" value="gotowe" >
+
+      </form>
+    </div>
+  </body>
+</html>
+
+
+
